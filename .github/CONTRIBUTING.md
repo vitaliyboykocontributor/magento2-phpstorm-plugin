@@ -114,7 +114,9 @@ This opt-in test downloads release sources into a temporary IDE test cache; rout
 
 # Plugin publication
 
-For a paired alpha, stage the GitHub prerelease as a draft and run the release workflow with its numeric draft ID. The desktop build uses the draft's tag (for example, `2026.3.8-alpha`) on the `alpha` channel. The headless build appends `-hce` on `hce-alpha`. Both Marketplace updates include the current changelog and the setup command for that tag.
+For production, set `pluginVersion` in [gradle.properties](../gradle.properties) and publish a stable GitHub release with a matching tag from a commit that includes [Publish production IDE plugin](workflows/publish-production.yml). The workflow verifies compatibility and uploads the desktop plugin to the default JetBrains Marketplace channel. HCE builds and installer uploads are part of the alpha workflow.
+
+For a paired alpha, stage the GitHub prerelease as a draft and run [Publish plugin alphas](workflows/gradlepublish.yml) on `5.4.0-develop` with its numeric draft ID. The desktop build uses the draft's tag (for example, `2026.3.8-alpha`) on the `alpha` channel. The headless build appends `-hce` on `hce-alpha`. Both Marketplace updates include the current changelog and the setup command for that tag. Publish the draft after the workflow has attached the installer.
 
 When switching from `2026.3.7-alpha.453835098` to tag-based versions, use a higher base version for the next automatic IDE update. JetBrains orders `2026.3.7-alpha-3` below that published build and `2026.3.8-alpha` above it.
 
