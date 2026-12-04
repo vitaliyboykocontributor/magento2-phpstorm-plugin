@@ -188,8 +188,6 @@ intellijPlatform {
             }
             if (stagedAlpha) {
                 val setup = """
-                    Codex and Claude Code can query Magento module dependencies, inspect XML declarations, and check whether a change requires a maintenance command through JetBrains Headless Code Engine.
-
                     To use Codex with JetBrains Headless Code Engine, run this command from the root of a Magento checkout with Composer dependencies installed.
 
                     ```sh

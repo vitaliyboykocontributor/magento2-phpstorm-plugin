@@ -9,6 +9,8 @@
 
 Install the desktop plugin through **Settings > Plugins** in PhpStorm, WebStorm, or IntelliJ IDEA.
 
+For Codex or Claude Code using JetBrains Headless Code Engine (HCE), run the [headless setup command](https://github.com/magento/magento2-phpstorm-plugin/blob/5.4.0-develop/modules/hce/README.md#install-on-a-development-host) from your Magento checkout. The installer downloads the matching Magento plugin from JetBrains Marketplace for the headless engine.
+
 <table align="center" style="border-collapse: collapse; width: 100%; text-align: center;">
   <caption style="font-size: 1.2em; margin-bottom: 10px;">
     <strong>PhpStorm IDE Plugin</strong> for a better Magento 2 development workflow.
@@ -111,8 +113,6 @@ You can ask your assistant to install skills through **`magento_skills`**, indep
 The `magento-inspect` skill covers source lookups, XML diagnostics, and `magento_maintenance` on desktop and HCE. Ask “Does my new data patch need a setup upgrade in this environment?” for an explicit runtime check. The tool reports the affected item, evidence, and a suggested next action. The `magento-scaffold` skill applies the same file checks to generated changes.
 
 The `magento-magerun` skill guides runtime investigation using the project's discovered Magerun and Magento CLI environment, including configuration, database, cron, indexing, and application diagnostics. Install it with `skills: ["magento-magerun"]`; command availability depends on the installed Magerun version and runtime.
-
-For Codex or Claude Code using the JetBrains Headless Code Engine (HCE) alpha, run the [headless setup command](modules/hce/README.md#install-on-a-development-host) from your Magento checkout. The installer downloads the matching headless build from JetBrains Marketplace.
 
 ## Setting up development environment
 
